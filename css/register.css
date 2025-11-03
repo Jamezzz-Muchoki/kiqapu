@@ -1,0 +1,41 @@
+form{
+    background-color: burlywood;
+    width: 75%;
+    margin: auto;
+    padding: 30px;
+    color: black;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(28, 25, 87);
+}
+
+legend{
+    font-size: 45px;
+    text-align: center;
+    font-weight: bolder;
+    
+}
+
+input[type=text],input[type=email],input[type=password],input[type=date],input[type=datetime-local],input[type=tel],
+select{
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    padding-left: 10px;
+}
+
+button{
+    color: blue;
+    background-color: brown;
+    padding: 15px;
+    border-radius: 5px;
+
+    display: block;
+    margin: auto;
+}
+
+body{
+    background-image: url("../images/blue-smoky-art-abstract-background_53876-110800\(1\).jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}

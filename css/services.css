@@ -1,0 +1,58 @@
+h1{
+    text-align: centre;
+    font-size: 30px;
+}
+
+#heading1{
+    color: burlywood;
+}
+#heading2{
+    color: black;
+}
+
+.paragraph{
+    font-weight: bold;
+    font-style: italic;
+}
+#vip{
+    background-color: blueviolet;
+    display: flex;
+    margin: 40px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+#vip img{
+    margin-right: 40px;
+    border-radius: 200px;
+}
+#shipping{
+    display: flex;
+}
+
+#mydiv{
+    margin-left: 40px;
+}
+
+#sharp {
+    display: flex;
+    background-color: white;
+    text-align: center
+    
+    
+}
+
+#cheap{
+    margin: 20px;
+    padding: 40px;
+}
+
+#Economy{
+    margin: 20px;
+    padding: 40px;
+}
+
+#business{
+    margin: 20px;
+    padding: 40px;
+}
